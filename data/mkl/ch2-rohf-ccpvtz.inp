@@ -1,0 +1,6 @@
+! ROHF cc-pVTZ NoRI VeryTightSCF
+* xyz 0 3
+C 0.0 0.0 0.1
+H 0.0 0.99 -0.3
+H 0.0 -0.99 -0.3
+*

@@ -1,0 +1,5 @@
+! RHF def2-TZVP NoRI VeryTightSCF
+* xyz 0 1
+I 0.0 0.0 0.0
+H 0.0 0.0 1.609
+*

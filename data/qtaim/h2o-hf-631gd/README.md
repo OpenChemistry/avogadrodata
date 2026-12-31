@@ -97,3 +97,7 @@ sulfur. `data/molden/SF4-reference-points.json` holds critic2 1.4.306 point
 values (`load SF4.molden xtb`, `rho`, `gradient`, `hessian`, `laplacian`, `G`)
 at 12 points around the sulfur atom, in Angstrom in the file's own frame.
 They are written by `make_reference_points.py` given the critic2 point output.
+
+`orca-hf-6-31gd-5d/h2o.mkl` was written by `orca_2mkl` (ORCA 6.1.0) from a
+rerun of `h2o.inp` without the `AIM` keyword; the rerun's Molden file is
+identical to `h2o.molden`.
