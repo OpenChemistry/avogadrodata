@@ -1,0 +1,7 @@
+! cc-pVDZ NoRI VeryTightSCF
+%casscf nel 4 norb 4 mult 1 end
+* xyz 0 1
+O 0.0 0.0 0.1173
+H 0.0 0.7572 -0.4692
+H 0.0 -0.7572 -0.4692
+*
